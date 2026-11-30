@@ -53,6 +53,7 @@
   --space-40: 40px;
   --space-48: 48px;
   --space-64: 64px;
+  --space-96: 96px; /** Scroll padding above the tab bar. */
   --radius-xs: 4px;
   --radius-sm: 8px;
   --radius-md: 12px; /** Inputs, small controls */
@@ -108,6 +109,7 @@
   --text-on-accent: var(--color-brand-ink); /** Always dark on lime — never white. 17.44:1. */
   --bg-canvas: var(--color-neutral-50); /** App background. Light is grey so white cards read as raised. */
   --bg-overlay: var(--color-overlay-light);
+  --bg-control-off: var(--color-neutral-500); /** Track of an inactive switch. Same values as border.interactive, named for a fill. */
   --surface-default: var(--color-neutral-0); /** Cards and inputs. 1.10:1 on canvas — pair with border.subtle or a shadow. */
   --surface-elevated: var(--color-neutral-0);
   --action-primary-bg: var(--color-brand-ink); /** Dark filled button on light; lime on dark. */

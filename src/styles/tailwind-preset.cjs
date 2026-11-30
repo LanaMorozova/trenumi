@@ -137,7 +137,8 @@ module.exports = {
         },
         "bg": {
           "canvas": "var(--bg-canvas)",
-          "overlay": "var(--bg-overlay)"
+          "overlay": "var(--bg-overlay)",
+          "control-off": "var(--bg-control-off)"
         },
         "surface": {
           "default": "var(--surface-default)",
@@ -229,6 +230,7 @@ module.exports = {
       "backgroundColor": {
         "canvas": "var(--bg-canvas)",
         "overlay": "var(--bg-overlay)",
+        "control-off": "var(--bg-control-off)",
         "default": "var(--surface-default)",
         "elevated": "var(--surface-elevated)",
         "action": {
@@ -309,7 +311,8 @@ module.exports = {
         "32": "var(--space-32)",
         "40": "var(--space-40)",
         "48": "var(--space-48)",
-        "64": "var(--space-64)"
+        "64": "var(--space-64)",
+        "96": "var(--space-96)"
       },
       "borderRadius": {
         "xs": "var(--radius-xs)",

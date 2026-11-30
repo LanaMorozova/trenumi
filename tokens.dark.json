@@ -26,6 +26,11 @@
     "overlay": {
       "$type": "color",
       "$value": "{color.overlay.dark}"
+    },
+    "control-off": {
+      "$type": "color",
+      "$value": "{color.dark.500}",
+      "$description": "Track of an inactive switch. Same values as border.interactive, named for a fill."
     }
   },
   "surface": {

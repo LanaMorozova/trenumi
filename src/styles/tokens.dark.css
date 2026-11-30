@@ -16,6 +16,7 @@
   --text-inverse: var(--color-brand-ink);
   --bg-canvas: var(--color-brand-ink);
   --bg-overlay: var(--color-overlay-dark);
+  --bg-control-off: var(--color-dark-500); /** Track of an inactive switch. Same values as border.interactive, named for a fill. */
   --surface-default: var(--color-dark-900);
   --surface-elevated: var(--color-dark-800);
   --action-primary-bg: var(--color-brand-lime);
