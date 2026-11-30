@@ -28360,7 +28360,7 @@
       "id": "TR-EX-0288",
       "priority": "Основна",
       "category": "Кардіо та інтервали",
-      "name_uk": "Бойові канати — хвилі",
+      "name_uk": "Почергові хвилі бойовими канатами",
       "name_en": "Battle rope alternating waves",
       "short_description": "Рухай руками почергово, створюючи хвилі вздовж канатів.",
       "exercise_type": "Кардіо",
@@ -28456,14 +28456,15 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Battle rope alternating waves"
+        "Battle rope alternating waves",
+        "Бойові канати — хвилі"
       ]
     },
     {
       "id": "TR-EX-0289",
       "priority": "Розширення",
       "category": "Кардіо та інтервали",
-      "name_uk": "Бойові канати — удари двома руками",
+      "name_uk": "Удари бойовими канатами об підлогу",
       "name_en": "Battle rope slams",
       "short_description": "Піднімай канати обома руками й опускай їх різким контрольованим рухом.",
       "exercise_type": "Кардіо",
@@ -28551,7 +28552,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Battle rope slams"
+        "Battle rope slams",
+        "Бойові канати — удари двома руками"
       ]
     },
     {

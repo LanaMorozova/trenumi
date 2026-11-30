@@ -57,7 +57,7 @@
         {
           "order": 3,
           "exercise_id": "TR-EX-0044",
-          "exercise_name_uk": "Хіп-траст зі штангою",
+          "exercise_name_uk": "Підйом таза зі штангою з опорою на лаву (хіп-траст)",
           "sets": 3,
           "target_reps": "8–12",
           "rest_seconds": 120,
@@ -250,7 +250,7 @@
         {
           "order": 3,
           "exercise_id": "TR-EX-0156",
-          "exercise_name_uk": "Зведення рук у тренажері пек-дек",
+          "exercise_name_uk": "Зведення рук у тренажері (пек-дек)",
           "sets": 2,
           "target_reps": "10–15",
           "rest_seconds": 75,
