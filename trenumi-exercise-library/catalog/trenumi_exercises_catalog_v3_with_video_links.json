@@ -179,7 +179,9 @@
       "video_match_verified": true,
       "video_verification_basis": "YouTube public watch page, Show transcript with timestamps; duration from player/native metadata",
       "search_aliases": [
-        "Bodyweight squat"
+        "Bodyweight squat",
+        "присід без ваги",
+        "присідання без ваги"
       ]
     },
     {
@@ -315,7 +317,9 @@
       "video_match_verified": true,
       "video_verification_basis": "YouTube public watch page, Show transcript with timestamps; duration from player/native metadata",
       "search_aliases": [
-        "Barbell back squat"
+        "Barbell back squat",
+        "присід зі штангою",
+        "присід зі штангою на спині"
       ]
     },
     {
@@ -456,7 +460,9 @@
       ],
       "video_verification_basis": "YouTube public watch page, Show transcript with timestamps; duration from player/native metadata",
       "search_aliases": [
-        "Barbell front squat"
+        "Barbell front squat",
+        "фронтальний присід",
+        "фронтальні присіди"
       ]
     },
     {
@@ -597,7 +603,10 @@
       ],
       "video_verification_basis": "YouTube public watch page, Show transcript with timestamps; duration from player/native metadata",
       "search_aliases": [
-        "Goblet squat"
+        "Goblet squat",
+        "гоблет присід",
+        "гоблет-присідання",
+        "кубкові присідання"
       ]
     },
     {
@@ -825,7 +834,9 @@
       "video_match_verified": true,
       "video_verification_basis": "YouTube Show transcript, timestamps 0:14–0:38; player duration 0:50",
       "search_aliases": [
-        "Smith machine squat"
+        "Smith machine squat",
+        "присідання в сміті",
+        "присід в сміті"
       ]
     },
     {
@@ -1073,7 +1084,9 @@
         }
       ],
       "search_aliases": [
-        "Sumo squat"
+        "Sumo squat",
+        "сумо присід",
+        "присід сумо"
       ]
     },
     {
@@ -1576,7 +1589,10 @@
       "video_match_verified": true,
       "video_verification_basis": "YouTube Show transcript with timestamps; player and native duration metadata",
       "search_aliases": [
-        "Hack squat machine"
+        "Hack squat machine",
+        "гак присідання",
+        "гак присід",
+        "гакк-присідання"
       ]
     },
     {
@@ -1860,7 +1876,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "45 degree leg press"
+        "45 degree leg press",
+        "жим платформи",
+        "жим ногами 45"
       ]
     },
     {
@@ -2235,7 +2253,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Seated leg extension"
+        "Seated leg extension",
+        "розгинання ніг у тренажері",
+        "розгинання квадрицепса"
       ]
     },
     {
@@ -2998,7 +3018,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Dumbbell Bulgarian split squat"
+        "Dumbbell Bulgarian split squat",
+        "болгарські",
+        "болгарські присідання",
+        "болгарські з гантелями"
       ]
     },
     {
@@ -3104,7 +3127,10 @@
       "video_uk_fallback_locale": "en",
       "video_verification_basis": "YouTube Show transcript 0:07–0:48; player 0:56",
       "search_aliases": [
-        "Smith machine Bulgarian split squat"
+        "Smith machine Bulgarian split squat",
+        "болгарські",
+        "болгарські присідання",
+        "болгарські в сміті"
       ]
     },
     {
@@ -3227,7 +3253,10 @@
       "video_uk_fallback_locale": "en",
       "video_verification_basis": "YouTube public watch page, Show transcript with timestamps; duration from player/native metadata",
       "search_aliases": [
-        "Bodyweight Bulgarian split squat"
+        "Bodyweight Bulgarian split squat",
+        "болгарські",
+        "болгарські присідання",
+        "болгарські без ваги"
       ]
     },
     {
@@ -3639,7 +3668,12 @@
         "зашагування на лаву",
         "виступи на лавку",
         "крок на лаву",
-        "степ ап"
+        "степ ап",
+        "заступи",
+        "заступи на лавку",
+        "заступання на лавку",
+        "зашагування на лавку",
+        "степ-ап"
       ]
     },
     {
@@ -3741,7 +3775,11 @@
       "search_aliases": [
         "Зашагування з гантелями",
         "Dumbbell step-up",
-        "зашагування на лавку з гантелями"
+        "зашагування на лавку з гантелями",
+        "заступи",
+        "заступи на лавку з гантелями",
+        "заступання з гантелями",
+        "степ ап з гантелями"
       ]
     },
     {
@@ -3834,7 +3872,10 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Спуск із платформи",
-        "Step-down"
+        "Step-down",
+        "спуски з лавки",
+        "степ даун",
+        "степ-даун"
       ]
     },
     {
@@ -4026,7 +4067,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Pistol squat"
+        "Pistol squat",
+        "пістолет",
+        "присідання пістолетик"
       ]
     },
     {
@@ -4404,7 +4447,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Glute bridge"
+        "Glute bridge",
+        "місток сідничний",
+        "ягідний міст",
+        "ягодичний міст"
       ]
     },
     {
@@ -4586,7 +4632,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Barbell glute bridge"
+        "Barbell glute bridge",
+        "ягідний міст зі штангою"
       ]
     },
     {
@@ -4682,7 +4729,9 @@
         "хіп траст",
         "хіптраст",
         "підйом таза зі штангою",
-        "сідничний міст на лаві"
+        "сідничний міст на лаві",
+        "хіп-траст",
+        "ягідний міст на лаві"
       ]
     },
     {
@@ -4787,7 +4836,9 @@
       "search_aliases": [
         "Хіп-траст у тренажері",
         "Machine hip thrust",
-        "хіп траст тренажер"
+        "хіп траст тренажер",
+        "хіп траст у тренажері",
+        "хіптраст у тренажері"
       ]
     },
     {
@@ -4880,7 +4931,9 @@
       "search_aliases": [
         "Хіп-траст у Сміті",
         "Smith machine hip thrust",
-        "хіп траст сміт"
+        "хіп траст сміт",
+        "хіп траст у сміті",
+        "хіптраст у сміті"
       ]
     },
     {
@@ -5157,7 +5210,8 @@
       "search_aliases": [
         "Frog pumps",
         "фрог пампс",
-        "жаб'ячий міст"
+        "жаб'ячий міст",
+        "фрог памп"
       ]
     },
     {
@@ -5248,7 +5302,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Seated hip abduction machine"
+        "Seated hip abduction machine",
+        "розведення ніг у тренажері",
+        "абдуктор"
       ]
     },
     {
@@ -5347,7 +5403,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Standing cable hip abduction"
+        "Standing cable hip abduction",
+        "махи вбік у кросовері",
+        "відведення ноги в кросовері"
       ]
     },
     {
@@ -5823,7 +5881,9 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Ракушка з міністрічкою",
-        "Banded clamshell"
+        "Banded clamshell",
+        "ракушка",
+        "клемшел"
       ]
     },
     {
@@ -5918,7 +5978,9 @@
       "video_verification_basis": "YouTube Show transcript 0:01–0:33; native metadata duration 40 s",
       "search_aliases": [
         "Відведення коліна у квадрупеді",
-        "Fire hydrant"
+        "Fire hydrant",
+        "пожежний гідрант",
+        "фаєр гідрант"
       ]
     },
     {
@@ -6010,7 +6072,10 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Махи ногою назад у квадрупеді",
-        "Donkey kick"
+        "Donkey kick",
+        "донкі кік",
+        "донкі-кік",
+        "мах назад навкарачки"
       ]
     },
     {
@@ -6101,7 +6166,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Cable glute kickback"
+        "Cable glute kickback",
+        "махи в кросовері",
+        "мах ногою назад на блоці",
+        "кікбек на сідниці"
       ]
     },
     {
@@ -6201,7 +6269,8 @@
       "video_uk_fallback_locale": "en",
       "video_verification_basis": "YouTube Show transcript with timestamps; native watch-page duration metadata",
       "search_aliases": [
-        "Machine glute kickback"
+        "Machine glute kickback",
+        "кікбек у тренажері"
       ]
     },
     {
@@ -6406,7 +6475,9 @@
       "video_verification_basis": "YouTube Show transcript with timestamps; native watch-page duration metadata",
       "search_aliases": [
         "Пул-тру через блок",
-        "Cable pull through"
+        "Cable pull through",
+        "пул тру",
+        "пул-тру"
       ]
     },
     {
@@ -6526,7 +6597,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Reverse hyperextension"
+        "Reverse hyperextension",
+        "зворотна гіпер",
+        "реверс гіпер"
       ]
     },
     {
@@ -6618,7 +6691,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Glute biased back extension"
+        "Glute biased back extension",
+        "гіпер на сідниці",
+        "гіперекстензія на сідниці"
       ]
     },
     {
@@ -7067,7 +7142,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Seated hip adduction machine"
+        "Seated hip adduction machine",
+        "зведення ніг у тренажері",
+        "аддуктор"
       ]
     },
     {
@@ -7367,7 +7444,12 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Barbell Romanian deadlift"
+        "Barbell Romanian deadlift",
+        "румунська",
+        "румунська зі штангою",
+        "румунська тяга штанга",
+        "рдл зі штангою",
+        "rdl"
       ]
     },
     {
@@ -7459,7 +7541,12 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Dumbbell Romanian deadlift"
+        "Dumbbell Romanian deadlift",
+        "румунська",
+        "румунська з гантелями",
+        "румунська тяга гантелі",
+        "рдл з гантелями",
+        "rdl"
       ]
     },
     {
@@ -7563,7 +7650,11 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Smith machine Romanian deadlift"
+        "Smith machine Romanian deadlift",
+        "румунська",
+        "румунська в сміті",
+        "румунська тяга у сміті",
+        "rdl"
       ]
     },
     {
@@ -7655,7 +7746,11 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Single leg Romanian deadlift"
+        "Single leg Romanian deadlift",
+        "румунська",
+        "одноногa румунська",
+        "румунська на одній нозі",
+        "single leg rdl"
       ]
     },
     {
@@ -7755,7 +7850,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Stiff leg deadlift"
+        "Stiff leg deadlift",
+        "тяга на прямих ногах",
+        "мертва тяга на прямих ногах"
       ]
     },
     {
@@ -7847,7 +7944,11 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Conventional barbell deadlift"
+        "Conventional barbell deadlift",
+        "станова",
+        "класична станова",
+        "дедліфт",
+        "deadlift"
       ]
     },
     {
@@ -7939,7 +8040,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Sumo deadlift"
+        "Sumo deadlift",
+        "станова сумо",
+        "сумо тяга",
+        "сумо станова"
       ]
     },
     {
@@ -8317,7 +8421,9 @@
       "search_aliases": [
         "Гудморнінг зі штангою",
         "Barbell good morning",
-        "гуд морнінг"
+        "гуд морнінг",
+        "гудморнінг",
+        "good morning"
       ]
     },
     {
@@ -8408,7 +8514,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Lying leg curl"
+        "Lying leg curl",
+        "згинання ніг в тренажері лежачи",
+        "біцепс стегна лежачи"
       ]
     },
     {
@@ -8499,7 +8607,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Seated leg curl"
+        "Seated leg curl",
+        "згинання ніг в тренажері сидячи",
+        "біцепс стегна сидячи"
       ]
     },
     {
@@ -9032,7 +9142,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Nordic hamstring curl"
+        "Nordic hamstring curl",
+        "нордичні згинання",
+        "нордік"
       ]
     },
     {
@@ -9124,7 +9236,9 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Глют-хем рейз",
-        "Glute ham raise"
+        "Glute ham raise",
+        "глют хем рейз",
+        "ghr"
       ]
     },
     {
@@ -9348,7 +9462,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Kettlebell swing"
+        "Kettlebell swing",
+        "свінг гирею",
+        "свінги з гирею"
       ]
     },
     {
@@ -9556,7 +9672,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Pull-up pronated"
+        "Pull-up pronated",
+        "підтягування широким хватом",
+        "підтягування прямим"
       ]
     },
     {
@@ -9648,7 +9766,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Chin-up supinated"
+        "Chin-up supinated",
+        "підтягування зворотним",
+        "підтягування на біцепс"
       ]
     },
     {
@@ -9950,7 +10070,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Assisted pull-up machine"
+        "Assisted pull-up machine",
+        "підтягування в гравітроні",
+        "гравітрон підтягування"
       ]
     },
     {
@@ -10042,7 +10164,11 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Wide grip lat pulldown"
+        "Wide grip lat pulldown",
+        "верхній блок",
+        "вертикальна тяга",
+        "тяга верхнього блоку широким хватом",
+        "тяга верхнього блока широким"
       ]
     },
     {
@@ -10147,7 +10273,9 @@
       "video_uk_fallback_locale": "en",
       "video_verification_basis": "YouTube Show transcript with timestamps; native watch-page duration metadata",
       "search_aliases": [
-        "Neutral grip lat pulldown"
+        "Neutral grip lat pulldown",
+        "вертикальна тяга нейтральним хватом",
+        "верхній блок нейтральним"
       ]
     },
     {
@@ -10251,7 +10379,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Supinated lat pulldown"
+        "Supinated lat pulldown",
+        "верхній блок зворотним хватом",
+        "вертикальна тяга зворотним"
       ]
     },
     {
@@ -10367,7 +10497,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Single arm lat pulldown"
+        "Single arm lat pulldown",
+        "тяга верхнього блоку однією рукою",
+        "вертикальна тяга однією рукою"
       ]
     },
     {
@@ -10459,7 +10591,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Close grip lat pulldown"
+        "Close grip lat pulldown",
+        "верхній блок вузьким хватом",
+        "вертикальна тяга вузьким"
       ]
     },
     {
@@ -10554,7 +10688,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Straight arm pulldown"
+        "Straight arm pulldown",
+        "пуловер на блоці",
+        "пуловер з канатом",
+        "тяга прямих рук"
       ]
     },
     {
@@ -10646,7 +10783,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Bent over barbell row"
+        "Bent over barbell row",
+        "тяга в нахилі зі штангою"
       ]
     },
     {
@@ -10739,7 +10877,9 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Тяга штанги з підлоги Пендлея",
-        "Pendlay row"
+        "Pendlay row",
+        "тяга пендлея",
+        "пендлей"
       ]
     },
     {
@@ -10831,7 +10971,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "One arm dumbbell row"
+        "One arm dumbbell row",
+        "тяга гантелі в нахилі",
+        "тяга однією гантеллю"
       ]
     },
     {
@@ -11119,7 +11261,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Seated close grip cable row"
+        "Seated close grip cable row",
+        "нижній блок вузьким",
+        "горизонтальна тяга вузьким",
+        "тяга сидячи вузьким хватом"
       ]
     },
     {
@@ -11231,7 +11376,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Seated wide grip cable row"
+        "Seated wide grip cable row",
+        "нижній блок широким",
+        "горизонтальна тяга широким"
       ]
     },
     {
@@ -11371,7 +11518,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Single arm seated cable row"
+        "Single arm seated cable row",
+        "нижній блок однією рукою"
       ]
     },
     {
@@ -11651,7 +11799,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "T bar row"
+        "T bar row",
+        "тяга т грифа",
+        "т гриф"
       ]
     },
     {
@@ -12705,7 +12855,10 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Тяга каната до обличчя",
-        "Face pull"
+        "Face pull",
+        "фейс пул",
+        "фейспул",
+        "тяга до обличчя"
       ]
     },
     {
@@ -12918,7 +13071,11 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Back extension"
+        "Back extension",
+        "гіперекстензія",
+        "гіпер на спину",
+        "розгинання спини",
+        "гіпер"
       ]
     },
     {
@@ -13109,7 +13266,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Dumbbell pullover"
+        "Dumbbell pullover",
+        "пуловер з гантелею",
+        "пуловер гантель"
       ]
     },
     {
@@ -13387,7 +13546,11 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Barbell bench press"
+        "Barbell bench press",
+        "жим лежачи",
+        "жим штанги",
+        "бенч прес",
+        "bench press"
       ]
     },
     {
@@ -13479,7 +13642,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Incline barbell bench press"
+        "Incline barbell bench press",
+        "жим на похилій",
+        "жим штанги під кутом",
+        "жим штанги на наклонній"
       ]
     },
     {
@@ -13666,7 +13832,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Close grip bench press"
+        "Close grip bench press",
+        "жим вузьким хватом",
+        "вузький жим"
       ]
     },
     {
@@ -13758,7 +13926,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Dumbbell bench press"
+        "Dumbbell bench press",
+        "жим гантелей",
+        "жим гантелей на горизонтальній лаві"
       ]
     },
     {
@@ -13850,7 +14020,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Incline dumbbell press"
+        "Incline dumbbell press",
+        "жим гантелей на наклонній",
+        "жим гантелей під кутом"
       ]
     },
     {
@@ -14218,7 +14390,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Smith machine bench press"
+        "Smith machine bench press",
+        "жим в сміті",
+        "жим лежачи в сміті"
       ]
     },
     {
@@ -14620,7 +14794,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Push-up"
+        "Push-up",
+        "віджимання",
+        "віджимання звичайні"
       ]
     },
     {
@@ -15102,7 +15278,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Parallel bar dip"
+        "Parallel bar dip",
+        "бруси"
       ]
     },
     {
@@ -15289,7 +15466,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Dumbbell chest fly"
+        "Dumbbell chest fly",
+        "розводка гантелей",
+        "розводка лежачи",
+        "розведення гантелей на груди"
       ]
     },
     {
@@ -15392,7 +15572,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Incline dumbbell fly"
+        "Incline dumbbell fly",
+        "розводка на похилій",
+        "розводка гантелей під кутом"
       ]
     },
     {
@@ -15483,7 +15665,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "High to low cable fly"
+        "High to low cable fly",
+        "кросовер на груди зверху",
+        "зведення на груди зверху"
       ]
     },
     {
@@ -15587,7 +15771,9 @@
       "video_uk_fallback_locale": "en",
       "video_verification_basis": "YouTube Show transcript with timestamps; player/native duration metadata",
       "search_aliases": [
-        "Low to high cable fly"
+        "Low to high cable fly",
+        "кросовер на груди знизу",
+        "зведення на груди знизу"
       ]
     },
     {
@@ -15678,7 +15864,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Mid cable chest fly"
+        "Mid cable chest fly",
+        "кросовер на груди",
+        "зведення рук на грудях"
       ]
     },
     {
@@ -15774,7 +15962,8 @@
         "пек дек",
         "пек-дек",
         "метелик",
-        "бабочка"
+        "бабочка",
+        "пекдек"
       ]
     },
     {
@@ -16242,7 +16431,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Seated dumbbell shoulder press"
+        "Seated dumbbell shoulder press",
+        "жим гантелей на плечі сидячи",
+        "жим на плечі сидячи"
       ]
     },
     {
@@ -16347,7 +16538,9 @@
       "video_uk_fallback_locale": "en",
       "video_verification_basis": "YouTube Show transcript with timestamps; player/native duration metadata",
       "search_aliases": [
-        "Standing dumbbell shoulder press"
+        "Standing dumbbell shoulder press",
+        "жим гантелей на плечі стоячи",
+        "жим на плечі стоячи"
       ]
     },
     {
@@ -16440,7 +16633,8 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Арнольд-прес",
-        "Arnold press"
+        "Arnold press",
+        "арнольд прес"
       ]
     },
     {
@@ -16532,7 +16726,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Standing barbell overhead press"
+        "Standing barbell overhead press",
+        "армійський жим",
+        "жим стоячи",
+        "мілітарі прес"
       ]
     },
     {
@@ -16923,7 +17120,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Single arm landmine press"
+        "Single arm landmine press",
+        "лендмайн жим",
+        "жим лендмайн"
       ]
     },
     {
@@ -17106,7 +17305,12 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Dumbbell lateral raise"
+        "Dumbbell lateral raise",
+        "махи руками",
+        "махи в сторони",
+        "махи гантелями в сторони",
+        "махи на середню дельту",
+        "розведення гантелей стоячи"
       ]
     },
     {
@@ -17243,7 +17447,10 @@
       "video_match_verified": false,
       "video_short_format_verified": true,
       "search_aliases": [
-        "Single arm dumbbell lateral raise"
+        "Single arm dumbbell lateral raise",
+        "махи руками",
+        "мах гантеллю в сторону",
+        "махи однією рукою"
       ]
     },
     {
@@ -17334,7 +17541,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Cable lateral raise"
+        "Cable lateral raise",
+        "махи руками",
+        "махи в кросовері на плечі",
+        "махи вбік на блоці"
       ]
     },
     {
@@ -17425,7 +17635,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Machine lateral raise"
+        "Machine lateral raise",
+        "махи руками",
+        "махи у тренажері на плечі"
       ]
     },
     {
@@ -17516,7 +17728,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Dumbbell front raise"
+        "Dumbbell front raise",
+        "махи руками",
+        "махи перед собою",
+        "підйом гантелей перед собою"
       ]
     },
     {
@@ -17611,7 +17826,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Plate front raise"
+        "Plate front raise",
+        "махи перед собою з диском",
+        "підйом диска перед собою"
       ]
     },
     {
@@ -17714,7 +17931,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Bent over reverse fly"
+        "Bent over reverse fly",
+        "махи руками",
+        "махи на задню дельту",
+        "розводка в нахилі"
       ]
     },
     {
@@ -17808,7 +18028,10 @@
         "Розведення рук назад у тренажері пек-дек",
         "Reverse pec deck",
         "зворотний пек дек",
-        "розведення на задню дельту"
+        "розведення на задню дельту",
+        "зворотна бабочка",
+        "зворотний метелик",
+        "задня дельта у пек деці"
       ]
     },
     {
@@ -17899,7 +18122,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Cable rear delt fly"
+        "Cable rear delt fly",
+        "махи руками",
+        "махи на задню дельту у кросовері"
       ]
     },
     {
@@ -18082,7 +18307,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Upright barbell row"
+        "Upright barbell row",
+        "протяжка зі штангою",
+        "тяга до підборіддя"
       ]
     },
     {
@@ -19178,7 +19405,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Barbell biceps curl"
+        "Barbell biceps curl",
+        "підйом штанги на біцепс",
+        "біцепс зі штангою"
       ]
     },
     {
@@ -19269,7 +19498,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "EZ bar curl"
+        "EZ bar curl",
+        "підйом ez грифа на біцепс",
+        "біцепс з ez грифом"
       ]
     },
     {
@@ -19369,7 +19600,9 @@
       "video_uk_fallback_locale": "en",
       "video_verification_basis": "YouTube Show transcript with timestamps; player/native duration metadata",
       "search_aliases": [
-        "Standing dumbbell curl"
+        "Standing dumbbell curl",
+        "підйом гантелей на біцепс",
+        "біцепс з гантелями"
       ]
     },
     {
@@ -19561,7 +19794,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Hammer curl"
+        "Hammer curl",
+        "молотки",
+        "хаммер згинання",
+        "молотковий підйом"
       ]
     },
     {
@@ -19652,7 +19888,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Preacher curl"
+        "Preacher curl",
+        "лавка скотта",
+        "біцепс на скотті"
       ]
     },
     {
@@ -20323,7 +20561,9 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Згинання однієї руки за корпусом на блоці",
-        "Bayesian cable curl"
+        "Bayesian cable curl",
+        "згинання байєса",
+        "байєс на біцепс"
       ]
     },
     {
@@ -21076,7 +21316,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Rope triceps pushdown"
+        "Rope triceps pushdown",
+        "трицепс на блоці з канатом",
+        "розгинання на трицепс з канатом"
       ]
     },
     {
@@ -21167,7 +21409,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Bar triceps pushdown"
+        "Bar triceps pushdown",
+        "трицепс на блоці з прямим грифом",
+        "розгинання на трицепс з грифом"
       ]
     },
     {
@@ -21357,7 +21601,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Overhead rope triceps extension"
+        "Overhead rope triceps extension",
+        "французький жим на блоці",
+        "трицепс над головою на блоці"
       ]
     },
     {
@@ -21539,7 +21785,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "EZ bar skull crusher"
+        "EZ bar skull crusher",
+        "французький жим",
+        "французький з ez",
+        "французький лежачи"
       ]
     },
     {
@@ -21630,7 +21879,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Dumbbell skull crusher"
+        "Dumbbell skull crusher",
+        "французький жим",
+        "французький з гантелями",
+        "французький лежачи"
       ]
     },
     {
@@ -21729,7 +21981,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Seated overhead triceps extension"
+        "Seated overhead triceps extension",
+        "французький жим",
+        "французький сидячи"
       ]
     },
     {
@@ -21920,7 +22174,9 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Кікбек із гантеллю",
-        "Dumbbell triceps kickback"
+        "Dumbbell triceps kickback",
+        "кікбек на трицепс",
+        "трицепс назад з гантеллю"
       ]
     },
     {
@@ -22288,7 +22544,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Triceps focused dip"
+        "Triceps focused dip",
+        "бруси на трицепс",
+        "трицепсові бруси"
       ]
     },
     {
@@ -22562,7 +22820,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Forearm plank"
+        "Forearm plank",
+        "планка",
+        "планка на ліктях"
       ]
     },
     {
@@ -23225,7 +23485,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Crunch"
+        "Crunch",
+        "прес скручування",
+        "скручування на прес"
       ]
     },
     {
@@ -23316,7 +23578,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Reverse crunch"
+        "Reverse crunch",
+        "зворотні скручування на прес"
       ]
     },
     {
@@ -23407,7 +23670,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Bicycle crunch"
+        "Bicycle crunch",
+        "велосипед на прес",
+        "прес велосипед"
       ]
     },
     {
@@ -23607,7 +23872,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Hanging knee raise"
+        "Hanging knee raise",
+        "підйом колін у висі",
+        "прес на турніку коліна"
       ]
     },
     {
@@ -23706,7 +23973,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Hanging leg raise"
+        "Hanging leg raise",
+        "підйом ніг у висі",
+        "прес на турніку ноги"
       ]
     },
     {
@@ -24007,7 +24276,10 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Cable crunch"
+        "Cable crunch",
+        "прес на блоці",
+        "молитва на блоці",
+        "скручування з канатом"
       ]
     },
     {
@@ -24390,7 +24662,8 @@
         "Паллоф-прес",
         "Pallof press",
         "палоф прес",
-        "паллоф прес"
+        "паллоф прес",
+        "паллоф"
       ]
     },
     {
@@ -24487,7 +24760,8 @@
       "search_aliases": [
         "Паллоф-прес із еспандером",
         "Band Pallof press",
-        "палоф прес з гумою"
+        "палоф прес з гумою",
+        "паллоф з еспандером"
       ]
     },
     {
@@ -24600,7 +24874,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Russian twist"
+        "Russian twist",
+        "російський твіст",
+        "руські повороти"
       ]
     },
     {
@@ -24889,7 +25165,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Kneeling ab wheel rollout"
+        "Kneeling ab wheel rollout",
+        "ролик для преса",
+        "колесо на прес"
       ]
     },
     {
@@ -25092,7 +25370,9 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Холоу-холд",
-        "Hollow body hold"
+        "Hollow body hold",
+        "холоу холд",
+        "hollow hold"
       ]
     },
     {
@@ -25206,7 +25486,8 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Холоу-рок",
-        "Hollow rock"
+        "Hollow rock",
+        "холоу рок"
       ]
     },
     {
@@ -25388,7 +25669,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Dumbbell farmer carry"
+        "Dumbbell farmer carry",
+        "фермерська ходьба",
+        "прогулянка фермера"
       ]
     },
     {
@@ -25844,7 +26127,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Standing calf raise"
+        "Standing calf raise",
+        "литки стоячи",
+        "підйоми на литки стоячи"
       ]
     },
     {
@@ -26125,7 +26410,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Seated calf raise"
+        "Seated calf raise",
+        "литки сидячи",
+        "підйоми на литки сидячи"
       ]
     },
     {
@@ -27155,7 +27442,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Stationary bike"
+        "Stationary bike",
+        "велосипед тренажер",
+        "велоергометр"
       ]
     },
     {
@@ -27338,7 +27627,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Elliptical trainer"
+        "Elliptical trainer",
+        "еліпс",
+        "орбітрек"
       ]
     },
     {
@@ -27452,7 +27743,9 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Гребний ергометр",
-        "Rowing machine"
+        "Rowing machine",
+        "гребний тренажер",
+        "гребля на тренажері"
       ]
     },
     {
@@ -27544,7 +27837,8 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Лижний ергометр",
-        "Ski erg"
+        "Ski erg",
+        "скіерг"
       ]
     },
     {
@@ -27643,7 +27937,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Stair stepper"
+        "Stair stepper",
+        "степпер"
       ]
     },
     {
@@ -27825,7 +28120,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Jump rope"
+        "Jump rope",
+        "скакалка",
+        "стрибки на скакалці"
       ]
     },
     {
@@ -27930,7 +28227,8 @@
       "search_aliases": [
         "Джампінг-джеки",
         "Jumping jacks",
-        "джампінг джек"
+        "джампінг джек",
+        "джампінг джеки"
       ]
     },
     {
@@ -28021,7 +28319,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Burpee"
+        "Burpee",
+        "бурпі"
       ]
     },
     {
@@ -28457,7 +28756,10 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Battle rope alternating waves",
-        "Бойові канати — хвилі"
+        "Бойові канати — хвилі",
+        "канати хвилі",
+        "хвилі канатами",
+        "battle ropes"
       ]
     },
     {
@@ -28553,7 +28855,9 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Battle rope slams",
-        "Бойові канати — удари двома руками"
+        "Бойові канати — удари двома руками",
+        "канати удари",
+        "удари канатами"
       ]
     },
     {
@@ -28662,7 +28966,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Sled push"
+        "Sled push",
+        "штовхати сани",
+        "санки штовхання"
       ]
     },
     {
@@ -28853,7 +29159,9 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "Медбол-слем",
-        "Medicine ball slam"
+        "Medicine ball slam",
+        "слем медболом",
+        "кидок медболу в підлогу"
       ]
     },
     {
@@ -29139,7 +29447,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Box jump"
+        "Box jump",
+        "стрибки на бокс",
+        "бокс джамп"
       ]
     },
     {
@@ -29743,7 +30053,9 @@
       "search_aliases": [
         "Трастер із гантелями",
         "Dumbbell thruster",
-        "трастер"
+        "трастер",
+        "трастер з гантелями",
+        "трастери гантелі"
       ]
     },
     {
@@ -29838,7 +30150,8 @@
       "search_aliases": [
         "Трастер зі штангою",
         "Barbell thruster",
-        "трастер"
+        "трастер",
+        "трастери штанга"
       ]
     },
     {
@@ -30228,7 +30541,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Turkish get-up"
+        "Turkish get-up",
+        "турецький підйом",
+        "туркіш гетап"
       ]
     },
     {
@@ -31491,7 +31806,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Cat cow"
+        "Cat cow",
+        "кішка корова"
       ]
     },
     {
@@ -31792,7 +32108,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Child's pose"
+        "Child's pose",
+        "поза дитини"
       ]
     },
     {
@@ -31885,7 +32202,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Pigeon stretch"
+        "Pigeon stretch",
+        "голуб"
       ]
     },
     {
@@ -32593,7 +32911,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Butterfly stretch"
+        "Butterfly stretch",
+        "метелик розтяжка",
+        "розтяжка метелик"
       ]
     },
     {
@@ -32699,7 +33019,9 @@
       "video_uk_fallback_locale": "en",
       "search_aliases": [
         "90/90 ротація стегон",
-        "90 90 hip switches"
+        "90 90 hip switches",
+        "90 90",
+        "розтяжка 90/90"
       ]
     },
     {
@@ -33175,7 +33497,9 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Thoracic foam rolling"
+        "Thoracic foam rolling",
+        "ролер грудний відділ",
+        "міофасціальний реліз грудного відділу"
       ]
     },
     {
@@ -33371,7 +33695,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Quadriceps foam rolling"
+        "Quadriceps foam rolling",
+        "ролер квадрицепс"
       ]
     },
     {
@@ -33471,7 +33796,8 @@
       "video_uk_status": "Українськомовну версію ще не підібрано; допускається явний fallback на en",
       "video_uk_fallback_locale": "en",
       "search_aliases": [
-        "Glute foam rolling"
+        "Glute foam rolling",
+        "ролер сідниці"
       ]
     },
     {
