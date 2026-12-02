@@ -372,13 +372,13 @@ Source: `trenumi_workout_templates_v2.json` (owner, 2026-11-18; supersedes v1). 
 
 ## Exercise detail (2026-11-18)
 Source: `trenumi_exercises_catalog_v2.json`, taken from the owner's image work package. It has 341 entries and is an editorial draft that needs review by a certified coach.
-- [C] One master, `Exercise Detail` 886:2802 (Technique = Collapsed / Expanded). Content top to bottom:
-  - photo (`image_filename`)
+- [C] One master, `Exercise Detail` 886:2802, one layout since 2026-11-30. Content top to bottom:
+  - photo (`image_filename`), 350 × 300, 7:6
   - `name_uk`
   - chips `exercise_type` · `primary_muscle` · `equipment`
-  - one description made of `technique_setup` + `technique_execution` + `technique_key_cue` + `technique_common_mistakes`
-  - «Дивитися відео»
-  - «Детальна техніка», collapsed by default: starting position, execution, key cue, common mistake, safety.
+  - one comprehensive description (see «Library — final refinements»)
+  - a footer pinned above the home indicator with «Дивитися відео» (LG), see «Library — final refinements».
+- The «Детальна техніка» accordion and the `Technique=Expanded` variant were removed on 2026-11-30.
 - [C] `video_url` per exercise ID. The button shows only when a verified URL exists, and it opens the video outside the app (system browser or the YouTube app). The catalog has no `video_url` field yet, and the verified list will arrive separately.
 - [C] «Додати до тренування» appears only when the screen is opened from workout creation (D/08). The standalone library (LIBRARY/04a) hides it. Favourite is a white star, filled when on.
 - [C] No client weights, sets, reps or rest here, and no trainer notes; they belong to the workout or the session.
@@ -460,26 +460,23 @@ Design and rules for handing Library to iOS. Nothing here is implemented: there 
 
 ### Own exercises
 - [C] Trainers create their own exercises. «+» on LIBRARY 04 opens «Нова вправа» (LIBRARY 05 `1420:5038`, end of form 05a).
-- [C] Fields: «Назва вправи» and «Основна група м’язів» are required (*). Optional: «Додаткові групи м’язів», «Тип вправи», «Обладнання», «Короткий опис техніки», «Детальна техніка», «Фото або ілюстрація», «Посилання на відео». Optional fields are never forced.
+- [C] Fields: «Назва вправи», «Основна група м’язів», «Опис» and «Фото або ілюстрація» are required (*) since 2026-12-01 (owner). Optional: «Додаткові групи м’язів», «Тип вправи», «Обладнання», «Посилання на відео». Optional fields are never forced.
   - [A] The main muscle group is single-select; other groups and equipment are multi-select; the type is single-select. The main group cannot also be picked as an extra one.
   - [A] Video is a link only (YouTube, Vimeo or another https address) and opens outside the app. There is no video upload or hosting in the MVP (CLAUDE.md §3). A link that is not https shows «Перевір посилання».
   - [A] The photo comes from the camera or the photo library through the system picker; one image, cropped to the catalogue ratio.
-  - [A] «Детальна техніка» is free text; each line becomes a step on the exercise screen.
+  - [C] One «Опис» field since 2026-12-01 (owner): the two technique fields were merged, so the form matches the detail, which shows one description.
 - [C] Own exercises can be created, edited and deleted. Official Trenumi exercises cannot: their ⋯ menu has only «Повідомити про помилку».
 - [C] Own exercises appear in the general catalogue and in the workout builder, next to official ones.
-  - [A] They are told apart without a badge: the «Мої» quick filter, the subtitle «Моя вправа · <група>», and a placeholder thumbnail when there is no photo.
+  - [A] They are told apart without a badge: the «Мої» quick filter, the subtitle «Моя вправа · <група>». Since 2026-12-01 an own exercise always has a photo, so there is no placeholder thumbnail.
 - [C] An own exercise already used in saved workouts:
   - [A] Editing it updates the library workouts that use it; workouts already assigned to clients keep their snapshot.
   - [A] Deleting it asks first and names the count: «Вправа є в 3 тренуваннях. Вона залишиться в них, але зникне з каталогу.» The exercise is hidden from the catalogue and the builder; saved and assigned workouts keep it.
 - [C] CREATE D/09 (`314:5520`) uses the same `Custom Exercise Form` as LIBRARY 05 since 2026-11-30 (exercise-library-spec §6.3).
 
 ### Exercise screen
-- [C] «Детальна техніка» is an accordion on the same page (`Exercise Detail`, variant `Technique=Expanded`, LIBRARY 04a-1 `1419:39974`). A tap opens it in place; a second tap closes it.
-- [C] The summary is `short_description`; the block adds «Вихідне положення», «Головне», «Типова помилка», «Безпека». «Виконання» shows only when it differs from the summary, which today it never does (2026-11-30, exercise-library-spec §6.2). Long text wraps and the page scrolls; the frame shows the full scroll height, the viewport is 844.
+- [C] Superseded on 2026-11-30 by «Library — final refinements»: one description, no accordion, «Дивитися відео» pinned at the bottom.
 - [C] The star adds or removes the exercise from favourites. It starts off.
-- [C] «Дивитися відео» opens the exercise's video link (exercise-library-spec §5).
 - [C] ⋯ holds «Повідомити про помилку» (§10 of the spec).
-- [A] VoiceOver reads the accordion as a button with «згорнуто» or «розгорнуто».
 
 ### Error reports and Telegram (requirement, not built)
 - [C] The report sheet stays as drawn (LIBRARY 04c): a problem type, an optional comment, «Надіслати».
@@ -503,7 +500,7 @@ Design and rules for handing Library to iOS. Nothing here is implemented: there 
 - [C] Deleting the trainer's default questionnaire, or moving it to the other category, makes the Trenumi questionnaire the default again for the category it left.
 
 ### Question editor
-- [C] «Обов’язкове питання» is a switch on the right of its label, under «Тип відповіді». Switching changes only the editor's state; «Зберегти» writes it to the questionnaire draft.
+- [C] «Обов’язкове питання» is the first card of «Налаштування відповіді». Since 2026-12-01 every setting there is a `List Item` card with the shared `Checkbox` (see «Owner corrections 2026-12-01»). Checking changes only the editor's state; «Зберегти» writes it to the questionnaire draft.
 - [C] «Зберегти» is the primary full-width button; «Скасувати» is the secondary one under it. They are never placed side by side to save height.
 - [C] The footer sits above the home indicator (32 bottom padding); the page scrolls above it, and with the keyboard open the focused field scrolls above the keyboard (03c-a).
 - [C] The page stays a full screen. «Зберегти» updates only this question in the draft; «Зберегти анкету» saves the questionnaire.
@@ -518,14 +515,14 @@ Design and rules for handing Library to iOS. Nothing here is implemented: there 
   | Так / Ні + пояснення | off | on |
   | Так / Ні / Не хочу відповідати + пояснення | on | on |
 
-- [C] The explanation is a separate text field, not another answer option. With it on, the trainer picks when it shows: «Завжди», «Після «Так»» or «Після «Ні»», and whether it is required («Пояснення обов’язкове»). It is optional by default. LIBRARY 03c-c (`1417:1455`) shows one state.
+- [C] The explanation is a separate text field, not another answer option. With it on, its card grows to hold the dependent settings: «Коли показувати пояснення» (select field: «Завжди», «Після «Так»», «Після «Ні»») and «Пояснення обов’язкове». It is optional by default. With it off they are hidden and take no space. LIBRARY 03c-c `1417:1455` (on) and 03c-d `1446:8110` (off).
 - [A] The explanation never shows after «Не хочу відповідати». A required explanation is required only when its condition is met.
 - [A] The client sees the field labelled «Розкажи детальніше», as in the Client App today.
 - [C] All eight answer types stay: один варіант, кілька варіантів, короткий текст, довгий текст, так або ні, число, дата, шкала оцінки.
 - Client App check, screens unchanged: CLIENT Q/03 already shows a details field after «Так», and Q/06 shows a warning after «Так». Both are covered by «Після «Так»». Number, date and scale got client screens on 2026-11-30 (see «Library — closure»).
 
 ### Exercise filters
-- [C] In the filter sheet, chips are 4 apart in both directions; groups keep 24 between them and 12 from their title. The pill is 40 high inside a 48 target, so rows look 12 apart.
+- [C] Superseded on 2026-11-30: chips are 8 apart horizontally and 0 between wrapped rows (see «Library — final refinements»); groups keep 24 between them and 12 from their title.
 - [C] On the raised sheet surface, inactive chips use `bg/action-secondary`, the surface of the rows in the Create sheet. Selected chips keep the lime text and get a lime outline (`border/accent`). This is the new `Surface=Sheet` variant of `Chip`; chips on dark screens are unchanged (`Surface=Default`).
 - [C] Multi-select inside each group; groups combine (AND between groups, OR inside one). «Скинути» clears everything; the primary button shows the live count, «Показати N вправ». Muscle filters use the primary group only (2026-11-30). No result: LIBRARY 04f when the filters cause it, 04l when the query does.
 
@@ -607,7 +604,7 @@ Frames on 📲 Client App, «C06 · Questionnaire», second row: Q/09 `1437:1380
 - [C] Required questions have no «Пропустити»; «Далі» stays off until there is a valid answer. Optional questions keep «Пропустити».
 - [C] **Number:** the numeric keypad opens with the screen; «Далі» rides above the keyboard. Only a number is accepted; anything else (a pasted word) shows «Введи число, наприклад 3» under the field and keeps the value.
 - [C] **Date:** a field with a calendar icon opens the Apple compact calendar under it, as in CREATE C/07. Picking a date fills the field.
-- [C] **Rating scale:** the range and end labels come from the trainer's question (the question editor rules in «Library — questionnaire builder»); nothing is hard-coded. Values are chips in one row, equal width, 4 apart; one tap picks a value; the end labels sit under the first and last value. [A] A range of more than seven values wraps to a second row.
+- [C] **Rating scale:** the range and end labels come from the trainer's question (the question editor rules in «Library — questionnaire builder»); nothing is hard-coded. Values are chips in one row, equal width, 8 apart; one tap picks a value; the end labels sit under the first and last value. [A] A range of more than seven values wraps to a second row.
 - [C] Back keeps every answer; autosave and progress work as in Q/00–Q/08.
 
 ### Search — approved
@@ -615,12 +612,79 @@ Frames on 📲 Client App, «C06 · Questionnaire», second row: Q/09 `1437:1380
 
 ### Tokens — synced
 - [C] `space/96` and `bg/control-off` are in `tokens.json` / `tokens.dark.json` and the generated CSS, under the JSON's existing groups (`space`, `bg`). `bg/control-off` has the same values as `border/interactive` in both modes.
-- [C] `Chip` `Surface=Sheet` stays the variant for chips on raised sheets; chips keep 4 between them and between rows.
+- [C] `Chip` `Surface=Sheet` stays the variant for chips on raised sheets. Spacing superseded: 8 between chips, 0 between rows.
 - Known: the JSON still uses the colour names from before the 2026-11-24 regroup (tokens.md §7.6); that full re-export is a separate task.
 
 ### Still open
 - [O] iOS and backend: everything above, plus the search index, own exercises with ownership checks, soft delete with snapshots, error-report storage and the Telegram delivery job (exercise-library-spec §10).
 - [O] The technical stack and image storage are not chosen (CLAUDE.md §3, PRD D1).
+
+## Library — final refinements (2026-11-30, owner)
+Brief «Library Final UX/UI Refinements»; it supersedes earlier Library decisions where they conflict. Designed and documented; nothing implemented or tested.
+
+### Exercise description
+- [C] `Exercise Detail` has one layout: illustration 350 × 300 (7:6), name, tags, one description. The «Детальна техніка» accordion, the `Technique=Expanded` variant and LIBRARY 04a-1 were removed.
+- [C] «Дивитися відео» is a fixed button at the bottom, size LG (56), in a footer pinned above the home indicator: padding 12/20/32/20, fill `bg/background`, the page scrolls above it (2026-12-01, owner). From workout creation the footer holds the primary «Додати до тренування» first and «Дивитися відео» under it (CREATE D/08). Each button shows only when it applies; without both, the footer is empty and invisible.
+- [C] The description is one paragraph of about 40–60 words: starting position, execution, breathing where relevant, key cues and mistakes to avoid. It hugs its text: no fixed height, line limit or ellipsis. Example in Figma: «Жим штанги лежачи» on LIBRARY 04a `886:15853`.
+- [C] The catalogue text is prepared separately on GitHub; the structured technique fields stay in the JSON for future use and are not shown separately.
+
+### Select fields in the exercise form
+- [C] The approved select is the existing `Text Field` with a trailing `chevron-down`, as in A1 1.12 «Супровід» and «Формат». No new dropdown component.
+- [C] In the `Custom Exercise Form` (UI Kit `1433:3959`, used by LIBRARY 05, 05a, 05d and CREATE D/09) the four chip groups became select fields:
+  - «Основна група м’язів», required, single choice: a sheet of `Choice Tile` `Selection=Single`, no indicator, that closes on a tap (LIBRARY 05k `1445:11400`). Placeholder «Обрати групу м’язів».
+  - «Додаткові групи м’язів», optional, multiple: a sheet of `Choice Tile` `Selection=Multiple` with «Застосувати» · «Скасувати» (05l `1445:11949`). Placeholder «Обрати групи м’язів». The main group is not listed there; choosing as main a group already in the extra ones removes it from them.
+  - «Тип вправи», single, same pattern as the main group; «Обладнання», multiple, same pattern as the extra groups. [A] Placeholders «Обрати тип вправи», «Обрати обладнання». Taxonomies unchanged.
+  - Chosen values show in the field, comma-separated; a long list wraps to a new line and never runs under the chevron.
+- [C] The exercise library filters keep their chips.
+- [C] «Тип відповіді» and «Коли показувати пояснення» in the question editor use the same select field (`chevron-down`).
+
+### Questionnaire cards
+- [C] The question count always comes first: «7 питань · За замовчуванням», «7 питань · Моя анкета». Ukrainian plurals: 1 питання, 2 питання, 5 питань, 21 питання (locale plural rules, never `count == 1`).
+
+### Question editor
+- [C] Main information: «Текст питання» and «Тип відповіді». Then options for the choice types. Then one group, «Налаштування відповіді»: «Обов’язкове питання», and for «Так або ні» also «Дозволити «Не хочу відповідати»» and «Дозволити пояснення». Since 2026-12-01 each is a card with a checkbox, not a switch row (see «Owner corrections 2026-12-01»).
+- [C] The dependent settings sit inside the «Дозволити пояснення» card and only when it is on (03c-c on, 03c-d off).
+- [C] The `Textarea` master no longer keeps an empty helper row: its «Meta» row shows only with helper text or in the Error state. This removed 9 px under every multi-line field.
+
+### Chips
+- [C] Final values for wrapped chip groups: component 48 high with a 40 pill, width hugs, 8 between chips (`space/8`), 0 between rows (`space/0`), parent fills the width and hugs the height, horizontal Auto Layout with wrap. Applied to the Filter Sheet and the Client App rating scale; the quick-filter row is unchanged.
+
+### Filter sheet
+- [C] `Filter Sheet` is now a set with `Scroll=Top` and `Scroll=Bottom`. Both are the same sheet; the body scrolls, the actions stay fixed above the home indicator. LIBRARY 04d `1365:5067` shows the top, 04d-1 `1446:27676` the end with every equipment chip.
+
+### Empty exercise search
+- [C] No match and no filters (04l `1425:14624`): «Вправ не знайдено» · «Не знайшов потрібну вправу? Додай власну до бібліотеки.» · primary «Додати вправу». It opens New Exercise with the query prefilled as an editable name; saving adds the exercise to the trainer's own. From Create Workout it returns to the draft afterwards. The × in the field still clears the query.
+- [C] When filters cause the empty result (04f), the action stays «Скинути фільтри» and keeps the query. «Додати вправу» is never the main action there.
+
+### Custom exercise description
+- [C] The `Custom Exercise Form` has one «Опис» field (required, see «Owner corrections 2026-12-01») instead of «Короткий опис техніки» and «Детальна техніка» (2026-12-01, owner). Placeholder «Як виконувати вправу». The own exercise detail shows it as the description. LIBRARY 05, 05a, 05d and CREATE D/09 use it.
+
+## Owner corrections (2026-12-01)
+Owner review of the Library refinements. Designed and documented; nothing implemented or tested.
+
+### Selection sheets
+- [C] Selection rows use the onboarding `Choice Tile` (56 high, 12 apart), never `List Item` with a `Radio`. The `Choice Tile` rule applies: single choice has no indicator and a tap answers; multiple choice has the shared `Checkbox` on the right and a confirm button.
+- [C] LIBRARY 05k «Основна група м’язів»: `Selection=Single`, the chosen group is the selected tile; a tap selects and closes the sheet.
+- [C] LIBRARY 05l «Додаткові групи м’язів»: `Selection=Multiple`, then «Застосувати» · «Скасувати». The main group is not in the list at all, instead of a disabled row.
+- [A] «Тип вправи» and «Обладнання» follow the same two patterns; not drawn.
+
+### Required fields in the exercise form
+- [C] Required: «Назва вправи», «Основна група м’язів», «Опис», «Фото або ілюстрація». Optional: «Додаткові групи м’язів», «Тип вправи», «Обладнання», «Посилання на відео».
+- [C] `Custom Exercise Form` is now a set: `Photo=Empty` shows «Додати фото»; `Photo=Added` shows the photo at the catalogue ratio (7:6, 350 × 300, never cropped or stretched) and «Змінити фото». A required photo can be replaced, never removed. LIBRARY 05a, 05d, 05f and 05g show `Photo=Added`; 05, 05k, 05l and CREATE D/09 show `Photo=Empty`.
+- [A] Validation stays the Library pattern: on «Зберегти вправу» an empty required field shows its error under it and the form scrolls to the first one. For the photo the error sits under «Додати фото».
+- [C] Own exercises always have a photo, so the placeholder plate on the detail and in lists is gone (05b, 05c, 05e, 05h, 05i, 04n). The photo in those frames is a catalogue image (`TR-EX-0135`) standing in for the trainer's own photo.
+
+### Native menus and alerts
+- [C] The ⋯ menu is the native iOS menu (`UIMenu`, Apple «Menu» component), with «Видалити» in system red (05c). The confirmations are native alerts (`UIAlertController`): 05g, 05h, 05i and 03c-b. Native alerts are a normal part of an app, not only of the system: Photos, Notes and Mail use them to confirm deleting or discarding. Our own bottom sheets stay for our own content (forms, lists, choices).
+- [C] In a destructive alert «Скасувати» or «Залишитися» is the bold cancel action and «Видалити» or «Не зберігати» is the destructive action in system red (Apple `Colors/Red`). The screen dims once, under the alert.
+- [A] In code the non-destructive alert button takes the app's accent colour; the Figma kit shows the system blue.
+
+### Question editor settings
+- [C] Every answer setting is a `List Item` card (`bg/surface`, radius 20, 12 apart) with the title on the left and the shared `Checkbox` on the right, the same card as «Анкета за замовчуванням» in the builder. The `Switch` master is for changes that apply at once; these settings apply on «Зберегти», so they take a checkbox.
+- [C] «Дозволити пояснення» checked: its card grows to hold «Коли показувати пояснення» (select field) and «Пояснення обов’язкове» (checkbox row). Unchecked: one card, nothing under it (03c-c `1417:1455` scrolled to the end, 03c-d `1446:8110`).
+
+### Open
+- [O] The Library 03 «Харчування» card has no question count, because the nutrition questions are not final.
 
 ## Create workout — four routes (2026-11-19, owner)
 - [C] The «Нове тренування» sheet, in order: Описати словами · З шаблону Trenumi · З мого тренування · Порожнє тренування. «З мого тренування» is hidden while the trainer has no saved workouts (D/01a).

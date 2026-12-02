@@ -65,10 +65,10 @@ The **`id`** (`TR-EX-0001` … `TR-EX-0341`) is the permanent key. It never chan
 | `name_en` | Shown when the app language is English; searchable in both languages |
 | `primary_muscle`, `equipment` | Row subtitle «Груди · Штанга»; detail chips |
 | `exercise_type` | Detail chip («Силова», «Функціональна», «Мобільність», «Кардіо») |
-| `secondary_muscles` | Detail, under «Детальна техніка» **[A]** |
+| `secondary_muscles` | Not shown on the detail since 2026-11-30; used for search only **[A]** |
 | `card_description` | List preview, if a short line is needed **[A]** |
-| `technique_setup` + `technique_execution` + `technique_key_cue` + `technique_common_mistakes` | Detail, the one visible technique paragraph |
-| the same four fields plus `technique_safety` | Detail, under «Детальна техніка» (collapsed) |
+| one comprehensive description, about 40–60 words | Detail, the only description (2026-11-30). The catalogue text is prepared separately on GitHub **[O]** field name |
+| `technique_setup`, `technique_execution`, `technique_key_cue`, `technique_common_mistakes`, `technique_safety` | Kept in the catalogue for future use; not shown separately since 2026-11-30 |
 | `image_filename` | Thumbnail and detail media |
 | `video_url` | «Дивитися відео» button only. **[C]** Author and length are not shown for now. |
 | `measurement_type` | Default parameters when the exercise is added to a workout (reps, time, distance) |
@@ -193,7 +193,7 @@ Figures below were computed from catalogue v3 (341 exercises) on 2026-11-19. The
 Counts recomputed on 2026-11-30 from the catalogue on `main` (`ffa6f48`).
 | Обране | the trainer's stars, not catalogue data | per trainer |
 
-**[C] Filter sheet** (the button at the end of the row). Three groups, multi-select inside each: «Групи м’язів» (12), «Тип вправи» (4: Силова, Функціональна, Мобільність, Кардіо) and «Обладнання» (the 11 equipment groups in §9). Values inside a group combine with OR, groups and the active chip combine with AND. «Показати N вправ» applies; «Скинути» clears the sheet. A swipe down closes it without applying. The filter button shows Active with the number of chosen values. Difficulty is not offered: every exercise has «Не визначено». Search placeholder: «Назва вправи».
+**[C] Filter sheet** (the button at the end of the row). Three groups, multi-select inside each: «Групи м’язів» (12), «Тип вправи» (4: Силова, Функціональна, Мобільність, Кардіо) and «Обладнання» (the 11 equipment groups in §9). Values inside a group combine with OR, groups and the active chip combine with AND. «Показати N вправ» applies; «Скинути» clears the sheet. A swipe down closes it without applying. The filter button shows Active with the number of chosen values. Difficulty is not offered: every exercise has «Не визначено». Search placeholder: «Назва вправи». Chips are 48 high with a 40 pill, 8 apart, rows touching (2026-11-30). The sheet is `Filter Sheet` `Scroll=Top|Bottom`.
 
 Figma: `Quick Filters` `1364:3682` (Scroll = Start / End), `Filter Button` `1359:3573`, `Filter Sheet` `1359:3818`. Six states on the 📚 Library page, sub-section «Exercise library · filters»: long list, «Руки» with the row scrolled, «Обране», sheet open, «Груди» + «Гантелі», empty search.
 
@@ -312,7 +312,7 @@ Within a tier: a match in the interface language first, then more query words ma
 - Typing never resets filters; changing filters never clears the query; clearing the query keeps the filters. Nothing resets both at once.
 
 #### Empty results — [C]
-- **No match for the query** (no filters, or the query finds nothing anywhere): «Вправ не знайдено» · «Спробуй іншу назву» · «Очистити пошук». LIBRARY 04l.
+- **No match for the query** (no filters, or the query finds nothing anywhere): «Вправ не знайдено» · «Не знайшов потрібну вправу? Додай власну до бібліотеки.» · primary «Додати вправу» (2026-11-30). It opens New Exercise with the query prefilled as an editable name; from Create Workout the draft is kept and the trainer returns to it after saving. The × in the field clears the query. LIBRARY 04l.
 - **Matches exist, but the filters exclude them all:** «Немає вправ із цими фільтрами» · «Без фільтрів знайдеться N вправ» (plural by locale) · «Скинути фільтри», which keeps the query. LIBRARY 04f («жим ногами» + Груди).
 
 #### Performance — [C]
@@ -327,10 +327,10 @@ The same index and rules serve the Exercise Library, adding exercises in Create 
 - Its whole lifecycle is in §6.3.
 
 #### Exercise detail — [C]
-- The summary under the name is `short_description`. «Детальна техніка» lists `technique_setup`, `technique_key_cue`, `technique_common_mistakes` and `technique_safety` under their headings.
-- `technique_execution` is shown in the block only when it differs from `short_description`. Today it is identical for all 341 exercises, so the block shows four sections and never repeats the summary.
-- The image keeps the catalogue's 7:6 ratio (350 × 300 on a 390 screen), never cropped or stretched. The block grows with its text; there is no fixed-height container.
-- The star is filled only when the exercise is in the trainer's favourites. The `Exercise Detail` master now defaults to Off.
+- One description of about 40–60 words under the name and tags (2026-11-30). No accordion. The text hugs its height.
+- «Дивитися відео» is a fixed LG button in a footer pinned above the home indicator; the page scrolls above it (2026-12-01). From workout creation «Додати до тренування» sits above it in the same footer.
+- The image keeps the catalogue's 7:6 ratio (350 × 300 on a 390 screen), never cropped or stretched.
+- The star is filled only when the exercise is in the trainer's favourites. The `Exercise Detail` master defaults to Off.
 
 #### Acceptance tests — specification, not code
 To be automated in the app codebase and run against the latest catalogue. Each case names the query, filters and expected result.
@@ -371,7 +371,9 @@ To be automated in the app codebase and run against the latest catalogue. Each c
 | Custom exercise lifecycle 05–05j, 04n, CREATE D/09 | yes | yes (§6.3) | no | no |
 | Client App number, date and scale questions | yes (CLIENT Q/09–Q/11a) | yes (flows.md) | no | no |
 | Ukrainian word forms | n/a | yes | no | no |
-| Exercise detail, collapsed and expanded | yes (04a, 04a-1) | yes | no | no |
+| Exercise detail, one description | yes (04a) | yes | no | no |
+| Select fields and selection sheets in the exercise form | yes (05–05d, 05k, 05l, D/09) | yes (§6.3) | no | no |
+| Filter sheet, top and bottom | yes (04d, 04d-1) | yes | no | no |
 | Error report to Telegram | sheet only (04c, 04d) | yes (§10) | no | no, future requirement |
 | Acceptance tests | n/a | yes (table above) | no | no |
 
@@ -381,7 +383,9 @@ To be automated in the app codebase and run against the latest catalogue. Each c
 
 #### One form — [C]
 - One component, `Custom Exercise Form` (UI Kit, «Components / Workout», `1433:3959`), is used for creating from the Library (LIBRARY 05, 05a), creating from Create Workout (CREATE D/09) and editing (LIBRARY 05d). Fields, order, validation and video behaviour are identical everywhere.
-- Required: «Назва вправи» and «Основна група м’язів». Optional: «Додаткові групи м’язів», «Тип вправи», «Обладнання», «Короткий опис техніки», «Детальна техніка», «Фото або ілюстрація», «Посилання на відео». Optional fields are never forced.
+- Since 2026-11-30 the four groups are select fields, not chips: «Основна група м’язів» and «Тип вправи» open a single-choice sheet of `Choice Tile` with no indicator that closes on a tap; «Додаткові групи м’язів» and «Обладнання» open a multiple-choice sheet of `Choice Tile` with the `Checkbox` on the right and «Застосувати» (2026-12-01: the onboarding tiles, not `List Item` with `Radio`). The main group is not listed among the extra ones. Chosen values show in the field and wrap rather than run under the chevron. Figma: LIBRARY 05k, 05l.
+- Required (2026-12-01, owner): «Назва вправи», «Основна група м’язів», «Опис» and «Фото або ілюстрація». Optional: «Додаткові групи м’язів», «Тип вправи», «Обладнання», «Посилання на відео». Optional fields are never forced. «Опис» replaced the two technique fields on 2026-12-01 and is shown as the exercise's description.
+- The photo shows in the form at the catalogue ratio with «Змінити фото» (`Custom Exercise Form` `Photo=Added`). A required photo can be replaced, never removed.
 - Validation follows the Library pattern (flows.md, questionnaire builder): errors under the field on save, scroll to the first one, nothing while typing. The name is trimmed and required; the main muscle group must be chosen. **[A]** An own exercise may not repeat the name of another own exercise; it may share a name with an official one.
 - The video is a link only. **[A]** It must be an https address; otherwise «Перевір посилання». No upload, no hosting in the MVP.
 
@@ -394,7 +398,8 @@ To be automated in the app codebase and run against the latest catalogue. Each c
 
 #### Detail and menu — [C]
 - Own and official exercises share `Exercise Detail`. Only the ⋯ menu differs: official «Повідомити про помилку» (04b), own «Редагувати» and the destructive «Видалити» (05c). No badge marks ownership.
-- An own exercise without a photo shows the empty plate with an image glyph (05b); without a video link there is no video button.
+- An own exercise always has a photo (required since 2026-12-01); without a video link there is no video button.
+- The ⋯ menu is the native iOS menu with «Видалити» in system red; confirmations are native alerts with the bold cancel action and the destructive action in system red (05g, 05h, 05i).
 
 #### Saving — [C]
 - Success only after the server confirms (05e). A failure keeps every value in the form, shows «Не вдалося зберегти вправу» at the top, and «Зберегти вправу» stays for another try (05f).
