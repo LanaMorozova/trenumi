@@ -64,7 +64,9 @@
       "max": null,
       "exclusive": [
         "Без обладнання"
-      ]
+      ],
+      "validation_trigger": "form_save",
+      "allow_empty_sheet_apply": true
     }
   },
   "ui": {
@@ -78,7 +80,14 @@
     "equipment_field": "equipment_groups",
     "exact_equipment_field": "equipment",
     "custom_equipment_field": "equipment_groups",
-    "equipment_search": "Picker matches category labels, aliases and exact items via mapping; library search indexes exercise name, existing search_aliases, exact equipment and exact equipment aliases without expanding a specific item to all exercises of its category."
+    "equipment_search": "Picker matches category labels, aliases and exact items via mapping; library search indexes exercise name, existing search_aliases, exact equipment and exact equipment aliases without expanding a specific item to all exercises of its category.",
+    "muscle_filter_field": "primary_muscle",
+    "quick_filter_field": "primary_muscle",
+    "filter_sheet_search": "single shared search across muscle groups, exercise types and equipment",
+    "selected_values_section": false,
+    "applied_filters_section": false,
+    "active_filter_count_badge": true,
+    "font_family": "Manrope"
   },
   "equipment_exact_items": [
     "Без обладнання",
