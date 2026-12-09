@@ -201,7 +201,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0002",
@@ -350,7 +351,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0003",
@@ -504,7 +506,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0004",
@@ -659,7 +662,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0005",
@@ -805,7 +809,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0006",
@@ -913,7 +918,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Машина Сміта"
-      ]
+      ],
+      "primary_equipment_group": "Машина Сміта"
     },
     {
       "id": "TR-EX-0007",
@@ -1060,7 +1066,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0008",
@@ -1187,7 +1194,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0009",
@@ -1298,7 +1306,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0010",
@@ -1446,7 +1455,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0011",
@@ -1594,7 +1604,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0012",
@@ -1743,7 +1754,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0013",
@@ -1848,7 +1860,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0014",
@@ -1961,7 +1974,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0015",
@@ -2066,7 +2080,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0016",
@@ -2171,7 +2186,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0017",
@@ -2284,7 +2300,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0018",
@@ -2389,7 +2406,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0019",
@@ -2489,7 +2507,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0020",
@@ -2589,7 +2608,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0021",
@@ -2704,7 +2724,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0022",
@@ -2820,7 +2841,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0023",
@@ -2927,7 +2949,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0024",
@@ -3034,7 +3057,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Машина Сміта"
-      ]
+      ],
+      "primary_equipment_group": "Машина Сміта"
     },
     {
       "id": "TR-EX-0025",
@@ -3148,7 +3172,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0026",
@@ -3258,7 +3283,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0027",
@@ -3368,7 +3394,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0028",
@@ -3492,7 +3519,8 @@
       "equipment_groups": [
         "Лава",
         "Машина Сміта"
-      ]
+      ],
+      "primary_equipment_group": "Машина Сміта"
     },
     {
       "id": "TR-EX-0029",
@@ -3631,7 +3659,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0030",
@@ -3746,7 +3775,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0031",
@@ -3851,7 +3881,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0032",
@@ -3986,7 +4017,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0033",
@@ -4102,7 +4134,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0034",
@@ -4223,7 +4256,8 @@
       "equipment_groups": [
         "Гантелі",
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0035",
@@ -4332,7 +4366,8 @@
       "detail_description_status": "Редакторська чернетка; потребує професійної рецензії",
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0036",
@@ -4444,7 +4479,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0037",
@@ -4549,7 +4585,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0038",
@@ -4648,7 +4685,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0039",
@@ -4753,7 +4791,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0040",
@@ -4866,7 +4905,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0041",
@@ -4968,7 +5008,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0042",
@@ -5069,7 +5110,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0043",
@@ -5169,7 +5211,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0044",
@@ -5277,7 +5320,8 @@
       "equipment_groups": [
         "Лава",
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0045",
@@ -5392,7 +5436,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0046",
@@ -5497,7 +5542,8 @@
       "equipment_groups": [
         "Лава",
         "Машина Сміта"
-      ]
+      ],
+      "primary_equipment_group": "Машина Сміта"
     },
     {
       "id": "TR-EX-0047",
@@ -5598,7 +5644,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0048",
@@ -5699,7 +5746,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0049",
@@ -5803,7 +5851,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0050",
@@ -5901,7 +5950,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0051",
@@ -6007,7 +6057,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0052",
@@ -6117,7 +6168,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0053",
@@ -6226,7 +6278,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0054",
@@ -6325,7 +6378,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0055",
@@ -6423,7 +6477,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0056",
@@ -6525,7 +6580,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0057",
@@ -6630,7 +6686,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0058",
@@ -6730,7 +6787,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0059",
@@ -6832,7 +6890,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0060",
@@ -6941,7 +7000,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0061",
@@ -7050,7 +7110,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0062",
@@ -7167,7 +7228,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0063",
@@ -7298,7 +7360,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0064",
@@ -7401,7 +7464,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0065",
@@ -7547,7 +7611,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0066",
@@ -7682,7 +7747,8 @@
       "equipment_groups": [
         "Еспандери",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0067",
@@ -7788,7 +7854,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0068",
@@ -7886,7 +7953,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0069",
@@ -7997,7 +8065,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0070",
@@ -8112,7 +8181,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0071",
@@ -8220,7 +8290,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0072",
@@ -8328,7 +8399,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0073",
@@ -8447,7 +8519,8 @@
       ],
       "equipment_groups": [
         "Машина Сміта"
-      ]
+      ],
+      "primary_equipment_group": "Машина Сміта"
     },
     {
       "id": "TR-EX-0074",
@@ -8556,7 +8629,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0075",
@@ -8669,7 +8743,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0076",
@@ -8780,7 +8855,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0077",
@@ -8890,7 +8966,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0078",
@@ -8997,7 +9074,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0079",
@@ -9114,7 +9192,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0080",
@@ -9223,7 +9302,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0081",
@@ -9330,7 +9410,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0082",
@@ -9431,7 +9512,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0083",
@@ -9532,7 +9614,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0084",
@@ -9641,7 +9724,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0085",
@@ -9750,7 +9834,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0086",
@@ -9855,7 +9940,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0087",
@@ -9959,7 +10045,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0088",
@@ -10120,7 +10207,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0089",
@@ -10226,7 +10314,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0090",
@@ -10365,7 +10454,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0091",
@@ -10472,7 +10562,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0092",
@@ -10603,7 +10694,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0093",
@@ -10707,7 +10799,8 @@
       ],
       "equipment_groups": [
         "Турнік"
-      ]
+      ],
+      "primary_equipment_group": "Турнік"
     },
     {
       "id": "TR-EX-0094",
@@ -10812,7 +10905,8 @@
       ],
       "equipment_groups": [
         "Турнік"
-      ]
+      ],
+      "primary_equipment_group": "Турнік"
     },
     {
       "id": "TR-EX-0095",
@@ -10943,7 +11037,8 @@
       ],
       "equipment_groups": [
         "Турнік"
-      ]
+      ],
+      "primary_equipment_group": "Турнік"
     },
     {
       "id": "TR-EX-0096",
@@ -11050,7 +11145,8 @@
       "equipment_groups": [
         "Еспандери",
         "Турнік"
-      ]
+      ],
+      "primary_equipment_group": "Турнік"
     },
     {
       "id": "TR-EX-0097",
@@ -11155,7 +11251,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0098",
@@ -11262,7 +11359,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0099",
@@ -11382,7 +11480,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0100",
@@ -11501,7 +11600,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0101",
@@ -11632,7 +11732,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0102",
@@ -11739,7 +11840,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0103",
@@ -11847,7 +11949,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0104",
@@ -11954,7 +12057,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0105",
@@ -12063,7 +12167,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0106",
@@ -12169,7 +12274,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0107",
@@ -12277,7 +12383,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0108",
@@ -12385,7 +12492,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0109",
@@ -12506,7 +12614,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0110",
@@ -12634,7 +12743,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0111",
@@ -12787,7 +12897,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0112",
@@ -12891,7 +13002,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0113",
@@ -12999,7 +13111,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0114",
@@ -13107,7 +13220,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0115",
@@ -13219,7 +13333,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0116",
@@ -13325,7 +13440,8 @@
       ],
       "equipment_groups": [
         "Машина Сміта"
-      ]
+      ],
+      "primary_equipment_group": "Машина Сміта"
     },
     {
       "id": "TR-EX-0117",
@@ -13459,7 +13575,8 @@
       ],
       "equipment_groups": [
         "Турнік"
-      ]
+      ],
+      "primary_equipment_group": "Турнік"
     },
     {
       "id": "TR-EX-0118",
@@ -13571,7 +13688,8 @@
       ],
       "equipment_groups": [
         "TRX"
-      ]
+      ],
+      "primary_equipment_group": "TRX"
     },
     {
       "id": "TR-EX-0119",
@@ -13683,7 +13801,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0120",
@@ -13793,7 +13912,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0121",
@@ -13895,7 +14015,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0122",
@@ -13994,7 +14115,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0123",
@@ -14105,7 +14227,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0124",
@@ -14278,7 +14401,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0125",
@@ -14406,7 +14530,8 @@
       ],
       "equipment_groups": [
         "Турнік"
-      ]
+      ],
+      "primary_equipment_group": "Турнік"
     },
     {
       "id": "TR-EX-0126",
@@ -14511,7 +14636,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0127",
@@ -14621,7 +14747,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0128",
@@ -14724,7 +14851,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0129",
@@ -14828,7 +14956,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0130",
@@ -14932,7 +15061,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0131",
@@ -15041,7 +15171,8 @@
       "equipment_groups": [
         "Лава",
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0132",
@@ -15147,7 +15278,8 @@
       "equipment_groups": [
         "Лава",
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0133",
@@ -15253,7 +15385,8 @@
       "equipment_groups": [
         "Лава",
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0134",
@@ -15358,7 +15491,8 @@
       "equipment_groups": [
         "Лава",
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0135",
@@ -15463,7 +15597,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0136",
@@ -15568,7 +15703,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0137",
@@ -15671,7 +15807,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0138",
@@ -15772,7 +15909,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0139",
@@ -15873,7 +16011,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0140",
@@ -15978,7 +16117,8 @@
       "equipment_groups": [
         "Лава",
         "Машина Сміта"
-      ]
+      ],
+      "primary_equipment_group": "Машина Сміта"
     },
     {
       "id": "TR-EX-0141",
@@ -16093,7 +16233,8 @@
       "equipment_groups": [
         "Лава",
         "Машина Сміта"
-      ]
+      ],
+      "primary_equipment_group": "Машина Сміта"
     },
     {
       "id": "TR-EX-0142",
@@ -16194,7 +16335,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0143",
@@ -16317,7 +16459,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0144",
@@ -16420,7 +16563,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0145",
@@ -16530,7 +16674,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0146",
@@ -16631,7 +16776,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0147",
@@ -16732,7 +16878,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0148",
@@ -16846,7 +16993,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0149",
@@ -16948,7 +17096,8 @@
       ],
       "equipment_groups": [
         "Бруси"
-      ]
+      ],
+      "primary_equipment_group": "Бруси"
     },
     {
       "id": "TR-EX-0150",
@@ -17053,7 +17202,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0151",
@@ -17157,7 +17307,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0152",
@@ -17272,7 +17423,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0153",
@@ -17373,7 +17525,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0154",
@@ -17487,7 +17640,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0155",
@@ -17588,7 +17742,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0156",
@@ -17693,7 +17848,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0157",
@@ -17801,7 +17957,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0158",
@@ -17904,7 +18061,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0159",
@@ -18005,7 +18163,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0160",
@@ -18106,7 +18265,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0161",
@@ -18211,7 +18371,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0162",
@@ -18327,7 +18488,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0163",
@@ -18432,7 +18594,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0164",
@@ -18536,7 +18699,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0165",
@@ -18646,7 +18810,8 @@
       "equipment_groups": [
         "Лава",
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0166",
@@ -18747,7 +18912,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0167",
@@ -18860,7 +19026,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0168",
@@ -18969,7 +19136,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0169",
@@ -19072,7 +19240,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0170",
@@ -19176,7 +19345,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0171",
@@ -19324,7 +19494,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0172",
@@ -19426,7 +19597,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0173",
@@ -19527,7 +19699,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0174",
@@ -19629,7 +19802,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0175",
@@ -19734,7 +19908,8 @@
       ],
       "equipment_groups": [
         "Диск"
-      ]
+      ],
+      "primary_equipment_group": "Диск"
     },
     {
       "id": "TR-EX-0176",
@@ -19849,7 +20024,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0177",
@@ -19955,7 +20131,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0178",
@@ -20057,7 +20234,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0179",
@@ -20160,7 +20338,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0180",
@@ -20265,7 +20444,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0181",
@@ -20368,7 +20548,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0182",
@@ -20477,7 +20658,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0183",
@@ -20586,7 +20768,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0184",
@@ -20694,7 +20877,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0185",
@@ -20804,7 +20988,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0186",
@@ -20914,7 +21099,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0187",
@@ -21017,7 +21203,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0188",
@@ -21157,7 +21344,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0189",
@@ -21260,7 +21448,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0190",
@@ -21359,7 +21548,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0191",
@@ -21460,7 +21650,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0192",
@@ -21561,7 +21752,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0193",
@@ -21671,7 +21863,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0194",
@@ -21781,7 +21974,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0195",
@@ -21883,7 +22077,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0196",
@@ -21986,7 +22181,8 @@
       "equipment_groups": [
         "Лава",
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0197",
@@ -22091,7 +22287,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0198",
@@ -22195,7 +22392,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0199",
@@ -22296,7 +22494,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0200",
@@ -22404,7 +22603,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0201",
@@ -22503,7 +22703,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0202",
@@ -22610,7 +22811,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0203",
@@ -22720,7 +22922,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0204",
@@ -22819,7 +23022,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0205",
@@ -22918,7 +23122,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0206",
@@ -23026,7 +23231,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0207",
@@ -23130,7 +23336,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0208",
@@ -23230,7 +23437,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0209",
@@ -23326,7 +23534,8 @@
       ],
       "equipment_groups": [
         "Диск"
-      ]
+      ],
+      "primary_equipment_group": "Диск"
     },
     {
       "id": "TR-EX-0210",
@@ -23425,7 +23634,8 @@
       ],
       "equipment_groups": [
         "Турнік"
-      ]
+      ],
+      "primary_equipment_group": "Турнік"
     },
     {
       "id": "TR-EX-0211",
@@ -23523,7 +23733,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0212",
@@ -23621,7 +23832,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0213",
@@ -23725,7 +23937,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0214",
@@ -23823,7 +24036,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0215",
@@ -23919,7 +24133,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0216",
@@ -24020,7 +24235,8 @@
       "equipment_groups": [
         "Лава",
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0217",
@@ -24121,7 +24337,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0218",
@@ -24229,7 +24446,8 @@
       "equipment_groups": [
         "Гантелі",
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0219",
@@ -24333,7 +24551,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0220",
@@ -24432,7 +24651,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0221",
@@ -24529,7 +24749,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0222",
@@ -24630,7 +24851,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0223",
@@ -24731,7 +24953,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0224",
@@ -24834,7 +25057,8 @@
       ],
       "equipment_groups": [
         "Бруси"
-      ]
+      ],
+      "primary_equipment_group": "Бруси"
     },
     {
       "id": "TR-EX-0225",
@@ -24935,7 +25159,8 @@
       ],
       "equipment_groups": [
         "Машина Сміта"
-      ]
+      ],
+      "primary_equipment_group": "Машина Сміта"
     },
     {
       "id": "TR-EX-0226",
@@ -25031,7 +25256,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0227",
@@ -25136,7 +25362,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0228",
@@ -25239,7 +25466,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0229",
@@ -25340,7 +25568,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0230",
@@ -25445,7 +25674,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0231",
@@ -25548,7 +25778,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0232",
@@ -25671,7 +25902,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0233",
@@ -25774,7 +26006,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0234",
@@ -25872,7 +26105,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0235",
@@ -25969,7 +26203,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0236",
@@ -26070,7 +26305,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0237",
@@ -26187,7 +26423,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0238",
@@ -26290,7 +26527,8 @@
       ],
       "equipment_groups": [
         "Турнік"
-      ]
+      ],
+      "primary_equipment_group": "Турнік"
     },
     {
       "id": "TR-EX-0239",
@@ -26401,7 +26639,8 @@
       ],
       "equipment_groups": [
         "Турнік"
-      ]
+      ],
+      "primary_equipment_group": "Турнік"
     },
     {
       "id": "TR-EX-0240",
@@ -26508,7 +26747,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0241",
@@ -26615,7 +26855,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0242",
@@ -26726,7 +26967,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0243",
@@ -26834,7 +27076,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0244",
@@ -26935,7 +27178,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0245",
@@ -27040,7 +27284,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0246",
@@ -27143,7 +27388,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0247",
@@ -27249,7 +27495,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0248",
@@ -27372,7 +27619,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0249",
@@ -27481,7 +27729,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0250",
@@ -27590,7 +27839,8 @@
       ],
       "equipment_groups": [
         "Блоки й кросовер"
-      ]
+      ],
+      "primary_equipment_group": "Блоки й кросовер"
     },
     {
       "id": "TR-EX-0251",
@@ -27695,7 +27945,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0252",
@@ -27806,7 +28057,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0253",
@@ -27920,7 +28172,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0254",
@@ -28043,7 +28296,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0255",
@@ -28148,7 +28402,8 @@
       ],
       "equipment_groups": [
         "Бруси"
-      ]
+      ],
+      "primary_equipment_group": "Бруси"
     },
     {
       "id": "TR-EX-0256",
@@ -28255,7 +28510,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0257",
@@ -28358,7 +28614,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0258",
@@ -28461,7 +28718,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0259",
@@ -28557,7 +28815,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0260",
@@ -28660,7 +28919,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0261",
@@ -28758,7 +29018,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0262",
@@ -28854,7 +29115,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0263",
@@ -28958,7 +29220,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0264",
@@ -29056,7 +29319,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0265",
@@ -29152,7 +29416,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0266",
@@ -29248,7 +29513,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0267",
@@ -29353,7 +29619,8 @@
       ],
       "equipment_groups": [
         "Тренажери"
-      ]
+      ],
+      "primary_equipment_group": "Тренажери"
     },
     {
       "id": "TR-EX-0268",
@@ -29457,7 +29724,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0269",
@@ -29553,7 +29821,8 @@
       ],
       "equipment_groups": [
         "Еспандери"
-      ]
+      ],
+      "primary_equipment_group": "Еспандери"
     },
     {
       "id": "TR-EX-0270",
@@ -29649,7 +29918,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0271",
@@ -29761,7 +30031,8 @@
       ],
       "equipment_groups": [
         "Кардіотренажери"
-      ]
+      ],
+      "primary_equipment_group": "Кардіотренажери"
     },
     {
       "id": "TR-EX-0272",
@@ -29865,7 +30136,8 @@
       ],
       "equipment_groups": [
         "Кардіотренажери"
-      ]
+      ],
+      "primary_equipment_group": "Кардіотренажери"
     },
     {
       "id": "TR-EX-0273",
@@ -29969,7 +30241,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0274",
@@ -30077,7 +30350,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0275",
@@ -30183,7 +30457,8 @@
       ],
       "equipment_groups": [
         "Кардіотренажери"
-      ]
+      ],
+      "primary_equipment_group": "Кардіотренажери"
     },
     {
       "id": "TR-EX-0276",
@@ -30288,7 +30563,8 @@
       ],
       "equipment_groups": [
         "Кардіотренажери"
-      ]
+      ],
+      "primary_equipment_group": "Кардіотренажери"
     },
     {
       "id": "TR-EX-0277",
@@ -30398,7 +30674,8 @@
       ],
       "equipment_groups": [
         "Кардіотренажери"
-      ]
+      ],
+      "primary_equipment_group": "Кардіотренажери"
     },
     {
       "id": "TR-EX-0278",
@@ -30531,7 +30808,8 @@
       ],
       "equipment_groups": [
         "Кардіотренажери"
-      ]
+      ],
+      "primary_equipment_group": "Кардіотренажери"
     },
     {
       "id": "TR-EX-0279",
@@ -30637,7 +30915,8 @@
       ],
       "equipment_groups": [
         "Кардіотренажери"
-      ]
+      ],
+      "primary_equipment_group": "Кардіотренажери"
     },
     {
       "id": "TR-EX-0280",
@@ -30750,7 +31029,8 @@
       ],
       "equipment_groups": [
         "Кардіотренажери"
-      ]
+      ],
+      "primary_equipment_group": "Кардіотренажери"
     },
     {
       "id": "TR-EX-0281",
@@ -30854,7 +31134,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0282",
@@ -30962,7 +31243,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0283",
@@ -31083,7 +31365,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0284",
@@ -31192,7 +31475,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0285",
@@ -31310,7 +31594,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0286",
@@ -31425,7 +31710,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0287",
@@ -31565,7 +31851,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0288",
@@ -31685,7 +31972,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0289",
@@ -31796,7 +32084,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0290",
@@ -31924,7 +32213,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0291",
@@ -32028,7 +32318,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0292",
@@ -32147,7 +32438,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0293",
@@ -32253,7 +32545,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0294",
@@ -32358,7 +32651,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0295",
@@ -32472,7 +32766,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0296",
@@ -32580,7 +32875,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0297",
@@ -32693,7 +32989,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0298",
@@ -32807,7 +33104,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0299",
@@ -32924,7 +33222,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0300",
@@ -33038,7 +33337,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0301",
@@ -33157,7 +33457,8 @@
       ],
       "equipment_groups": [
         "Гантелі"
-      ]
+      ],
+      "primary_equipment_group": "Гантелі"
     },
     {
       "id": "TR-EX-0302",
@@ -33267,7 +33568,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0303",
@@ -33373,7 +33675,8 @@
       ],
       "equipment_groups": [
         "Штанга"
-      ]
+      ],
+      "primary_equipment_group": "Штанга"
     },
     {
       "id": "TR-EX-0304",
@@ -33483,7 +33786,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0305",
@@ -33618,7 +33922,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0306",
@@ -33727,7 +34032,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0307",
@@ -33844,7 +34150,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0308",
@@ -33979,7 +34286,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0309",
@@ -34098,7 +34406,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0310",
@@ -34217,7 +34526,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0311",
@@ -34324,7 +34634,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0312",
@@ -34441,7 +34752,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0313",
@@ -34556,7 +34868,8 @@
       ],
       "equipment_groups": [
         "TRX"
-      ]
+      ],
+      "primary_equipment_group": "TRX"
     },
     {
       "id": "TR-EX-0314",
@@ -34663,7 +34976,8 @@
       ],
       "equipment_groups": [
         "TRX"
-      ]
+      ],
+      "primary_equipment_group": "TRX"
     },
     {
       "id": "TR-EX-0315",
@@ -34792,7 +35106,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0316",
@@ -34929,7 +35244,8 @@
       ],
       "equipment_groups": [
         "TRX"
-      ]
+      ],
+      "primary_equipment_group": "TRX"
     },
     {
       "id": "TR-EX-0317",
@@ -35044,7 +35360,8 @@
       ],
       "equipment_groups": [
         "Гирі"
-      ]
+      ],
+      "primary_equipment_group": "Гирі"
     },
     {
       "id": "TR-EX-0318",
@@ -35146,7 +35463,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0319",
@@ -35247,7 +35565,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0320",
@@ -35373,7 +35692,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0321",
@@ -35475,7 +35795,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0322",
@@ -35577,7 +35898,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0323",
@@ -35702,7 +36024,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0324",
@@ -35824,7 +36147,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0325",
@@ -35926,7 +36250,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0326",
@@ -36094,7 +36419,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0327",
@@ -36224,7 +36550,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0328",
@@ -36324,7 +36651,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0329",
@@ -36442,7 +36770,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0330",
@@ -36547,7 +36876,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0331",
@@ -36653,7 +36983,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0332",
@@ -36758,7 +37089,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0333",
@@ -36861,7 +37193,8 @@
       ],
       "equipment_groups": [
         "Функціональний інвентар"
-      ]
+      ],
+      "primary_equipment_group": "Функціональний інвентар"
     },
     {
       "id": "TR-EX-0334",
@@ -36965,7 +37298,8 @@
       ],
       "equipment_groups": [
         "Ролер"
-      ]
+      ],
+      "primary_equipment_group": "Ролер"
     },
     {
       "id": "TR-EX-0335",
@@ -37067,7 +37401,8 @@
       ],
       "equipment_groups": [
         "Ролер"
-      ]
+      ],
+      "primary_equipment_group": "Ролер"
     },
     {
       "id": "TR-EX-0336",
@@ -37174,7 +37509,8 @@
       ],
       "equipment_groups": [
         "Ролер"
-      ]
+      ],
+      "primary_equipment_group": "Ролер"
     },
     {
       "id": "TR-EX-0337",
@@ -37281,7 +37617,8 @@
       ],
       "equipment_groups": [
         "Ролер"
-      ]
+      ],
+      "primary_equipment_group": "Ролер"
     },
     {
       "id": "TR-EX-0338",
@@ -37390,7 +37727,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0339",
@@ -37492,7 +37830,8 @@
       ],
       "equipment_groups": [
         "Лава"
-      ]
+      ],
+      "primary_equipment_group": "Лава"
     },
     {
       "id": "TR-EX-0340",
@@ -37614,7 +37953,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     },
     {
       "id": "TR-EX-0341",
@@ -37716,7 +38056,8 @@
       ],
       "equipment_groups": [
         "Без обладнання"
-      ]
+      ],
+      "primary_equipment_group": "Без обладнання"
     }
   ],
   "video_collection_date": "2026-11-19",

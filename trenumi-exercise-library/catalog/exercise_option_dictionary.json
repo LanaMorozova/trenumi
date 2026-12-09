@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "source_catalog": "trenumi_exercises_catalog_v3_with_video_links.json",
-  "source_catalog_blob": "0b70cd3e1421d0f9ce53e1954b9480eedee6e1a3",
+  "source_catalog_blob": "eacaf3412c6f2482966eeec59d072bcd4adc45b9",
   "locale": "uk-UA",
   "muscle_groups": [
     "Біцепс",
@@ -80,6 +80,8 @@
     "equipment_field": "equipment_groups",
     "exact_equipment_field": "equipment",
     "custom_equipment_field": "equipment_groups",
+    "card_equipment_field": "primary_equipment_group",
+    "primary_equipment_rule": "primary_equipment_group holds the main equipment category of a catalogue exercise, copied from its own equipment_groups. One category: that category, Лава included. Лава with one other category: the other category. TR-EX-0034: Гантелі; TR-EX-0096: Турнік (owner decision 2026-12-09). Never derived from the position in the alphabetical array. Catalogue exercise card: primary_muscle · primary_equipment_group (Груди · Штанга). Own exercise card: Моя вправа · primary muscle group (Моя вправа · Сідниці). Exercise detail and filters read the full equipment_groups array.",
     "equipment_search": "Picker matches category labels, aliases and exact items via mapping; library search indexes exercise name, existing search_aliases, exact equipment and exact equipment aliases without expanding a specific item to all exercises of its category.",
     "muscle_filter_field": "primary_muscle",
     "quick_filter_field": "primary_muscle",
