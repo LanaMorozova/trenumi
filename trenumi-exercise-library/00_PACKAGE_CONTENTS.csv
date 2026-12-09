@@ -1,5 +1,6 @@
 ﻿file,source,role
 catalog/trenumi_exercises_catalog_v3_with_video_links.json,v3 JSON (3),single source of truth
+catalog/check_primary_equipment_group.py,Python check (standard library),validates primary_equipment_group of all 341 exercises
 links/01_main_video_links_341.csv,derived from JSON,341 primary selected links
 links/02_all_source_and_history_urls.csv,derived from JSON,all nested URLs (includes old/rejected candidates)
 images/batch_XX/trenumi_ex_XXXX.webp,image archive,341 original WebP files
